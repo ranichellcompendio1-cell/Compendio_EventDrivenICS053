@@ -1,0 +1,993 @@
+
+/* =========================
+   GENERAL STYLES
+   ========================= */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================
+   HEADER
+   ========================= */
+
+.header {
+    background-color: #003B73;
+    border: 4px solid #000000;
+    width: 90%;
+    height: 100px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header p {
+    font-size: 50px;
+    text-align: center;
+    font-weight: bolder;
+    color: #ffffff;
+}
+
+/* =========================
+   NAVIGATION
+   ========================= */
+
+#nav {
+    background-color: #0066A1;
+    border: 5px solid #000000;
+    width: 90%;
+    height: 30px;
+    margin: 10px auto 0 auto;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+#nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+/* =========================
+   MAIN CONTENT AND WELCOME
+   ========================= */
+
+.main {
+    background-color: #ffffff;
+    border: 5px solid #000000;
+    width: 90%;
+    height: 400px;
+    margin: 5px auto 0 auto;
+    box-sizing: border-box;
+    padding: 0;
+    position: relative;
+}
+
+.main iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    outline: none;
+    display: none;
+    box-sizing: border-box;
+}
+
+.welcome {
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    padding-top: 120px;
+}
+
+.welcome h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    font-size: 20px;
+}
+
+/* =========================
+   TABLES AND TABLE IMAGES
+   ========================= */
+
+table {
+    width: 100%;
+    height: 500px;
+    border: 2px solid #003B73;
+    border-collapse: collapse;
+    border-spacing: 0;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+td {
+    border: 2px solid #003B73;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 0;
+}
+
+td img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+td a {
+    text-decoration: none;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+
+.footer {
+    background-color: #003B73;
+    border: 5px solid #000000;
+    width: 90%;
+    height: 50px;
+    margin: 5px auto 0 auto;
+    box-sizing: border-box;
+}
+
+.footer p {
+    font-size: 12px;
+    text-align: center;
+    font-weight: bolder;
+    color: #ffffff;
+}
+
+/* =========================
+   HOME PAGE
+   ========================= */
+
+.home {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 10px 25px;
+}
+
+/* Main Home Content */
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-top: 5px;
+    min-height: 300px;
+}
+
+/* Left Text */
+
+.text {
+    width: 50%;
+    padding-left: 50px;
+    box-sizing: border-box;
+}
+
+.text h1 {
+    font-size: 45px;
+    line-height: 1.1;
+    margin: 0 0 20px 0;
+    color: #003B73;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.text p {
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* Shop Button */
+
+.shop-button {
+    display: inline-block;
+    background-color: #0066A1;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Right Image */
+
+.image-area {
+    width: 50%;
+    text-align: center;
+}
+
+.image-area img {
+    width: 450px;
+    height: 270px;
+    object-fit: contain;
+    border-radius: 20px;
+}
+
+/* Bottom Categories */
+
+.bottom {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.info {
+    width: 30%;
+}
+
+.info h3 {
+    font-size: 17px;
+    color: #003B73;
+    margin-bottom: 5px;
+}
+
+.info p {
+    font-size: 13px;
+    margin: 0;
+}
+
+/* =========================
+   PRODUCT PRICE AND BUTTON
+   ========================= */
+
+.product-price {
+    display: inline-block;
+    border: none;
+    padding: 3px 0;
+    margin: 3px 10px 3px 3px;
+}
+
+.product-bottom button {
+    border: 1px solid #003B73;
+    padding: 3px 8px;
+    margin: 3px 3px 3px 10px;
+    background-color: #ffffff;
+    color: #003B73;
+    cursor: pointer;
+}
+
+.product-bottom button:hover {
+    background-color: #0066A1;
+    color: #ffffff;
+}
+
+/* =========================
+   UNIFORM DETAILS PAGE
+   ========================= */
+
+/* Main Layout */
+
+.uniform-details {
+    width: 90%;
+    height: 360px;
+    margin: 15px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    box-sizing: border-box;
+}
+
+/* Uniform Image */
+
+.uniform-image {
+    width: 250px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.uniform-image img {
+    width: 500px;
+    height: 500px;
+    object-fit: contain;
+}
+
+/* Product Information */
+
+.uniform-info {
+    width: 350px;
+}
+
+.uniform-info h1 {
+    color: #003B73;
+    font-size: 30px;
+    margin: 0 0 5px 0;
+}
+
+.uniform-info h2 {
+    color: #0066A1;
+    font-size: 25px;
+    margin: 0 0 15px 0;
+}
+
+/* Uniform Options */
+
+.uniform-option {
+    margin-bottom: 10px;
+}
+
+.uniform-option label {
+    display: inline-block;
+    width: 90px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.uniform-option select {
+    width: 220px;
+    padding: 6px;
+    font-size: 15px;
+    border: 2px solid #003B73;
+}
+
+/* Buy Button */
+
+.buy-button {
+    margin-top: 8px;
+    background-color: #0066A1;
+    color: #ffffff;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.buy-button:hover {
+    background-color: #003B73;
+}
+
+/* =========================
+   PE UNIFORM DETAILS PAGE
+   ========================= */
+
+/* Main Layout */
+
+.pe-details {
+    width: 90%;
+    height: 360px;
+    margin: 15px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    box-sizing: border-box;
+}
+
+/* PE Image */
+
+.pe-image {
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pe-image img {
+    width: 500px;
+    height: 500px;
+    object-fit: contain;
+}
+
+/* Product Information */
+
+.pe-info {
+    width: 350px;
+}
+
+.pe-info h1 {
+    color: #003B73;
+    font-size: 30px;
+    margin: 0 0 5px 0;
+}
+
+.pe-info h2 {
+    color: #0066A1;
+    font-size: 25px;
+    margin: 0 0 15px 0;
+}
+
+/* PE Options */
+
+.pe-option {
+    margin-bottom: 10px;
+}
+
+.pe-option label {
+    display: inline-block;
+    width: 90px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.pe-option select {
+    width: 220px;
+    padding: 6px;
+    font-size: 15px;
+    border: 2px solid #003B73;
+}
+
+/* Buy Button */
+
+.pe-buy-button {
+    margin-top: 8px;
+    background-color: #0066A1;
+    color: #ffffff;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.pe-buy-button:hover {
+    background-color: #003B73;
+}
+
+/* =========================
+   ABOUT PAGE
+   ========================= */
+
+.about-page {
+    width: 92%;
+    margin: 25px auto;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000000;
+    box-sizing: border-box;
+}
+
+.about-page h1,
+.about-page h2 {
+    color: #003B73;
+}
+
+/* Our Story */
+
+.about-story {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    padding: 30px;
+    margin-bottom: 35px;
+    border: 2px solid #bbd8f0;
+    box-sizing: border-box;
+}
+
+.story-description {
+    width: 48%;
+}
+
+.story-description h1 {
+    font-size: 28px;
+    margin-top: 0;
+}
+
+.story-description p {
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* Developers */
+
+.about-developers {
+    width: 48%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.developer {
+    width: 46%;
+    text-align: center;
+    border: 2px solid #bbd8f0;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.developer img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+}
+
+.developer h3 {
+    font-size: 14px;
+    color: #003B73;
+    margin-bottom: 5px;
+}
+
+/* Map and Contact Details */
+
+.about-contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 25px;
+    padding: 25px;
+    border: 2px solid #bbd8f0;
+    box-sizing: border-box;
+}
+
+.about-map,
+.about-details {
+    width: 50%;
+    min-width: 0;
+}
+
+.about-map h2,
+.about-details h2 {
+    font-size: 23px;
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+/* Map */
+
+.about-map iframe {
+    display: block;
+    width: 100%;
+    height: 270px;
+    border: 2px solid #bbd8f0;
+    box-sizing: border-box;
+}
+
+.about-map p {
+    font-size: 13px;
+    color: #444444;
+}
+
+.about-map a {
+    display: block;
+}
+
+/* Contact Information */
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #f4f8fc;
+    border-left: 4px solid #0066A1;
+    overflow-wrap: anywhere;
+}
+
+.detail-item strong {
+    color: #003B73;
+    font-size: 14px;
+}
+
+.detail-item a,
+.detail-item p {
+    font-size: 14px;
+    margin: 0;
+}
+
+.detail-item a {
+    color: #0066A1;
+    text-decoration: none;
+}
+
+.detail-item a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVE LAYOUT
+   ========================= */
+
+@media screen and (max-width: 650px) {
+
+    .about-page {
+        width: 96%;
+        margin: 15px auto;
+    }
+
+    .about-story,
+    .about-contact {
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .story-description,
+    .about-developers,
+    .about-map,
+    .about-details {
+        width: 100%;
+    }
+
+    .about-developers {
+        gap: 10px;
+    }
+
+    .developer {
+        width: 50%;
+    }
+
+    .developer img {
+        height: 120px;
+    }
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE STYLES
+   ========================= */
+
+@media screen and (max-width: 650px) {
+
+    /* GENERAL */
+    body {
+        font-size: 16px;
+        overflow-x: hidden;
+    }
+
+    /* HEADER */
+    .header {
+        width: 96%;
+        height: auto;
+        min-height: 70px;
+        padding: 10px;
+    }
+
+    .header p {
+        font-size: clamp(22px, 6vw, 32px);
+        margin: 0;
+        overflow-wrap: anywhere;
+    }
+
+    /* NAVIGATION */
+    #nav {
+        width: 96%;
+        height: auto;
+        min-height: 40px;
+        padding: 6px 3px;
+    }
+
+    #nav a {
+        display: inline-block;
+        margin: 5px 8px;
+        font-size: 14px;
+    }
+
+    /* MAIN CONTENT */
+    .main {
+        width: 96%;
+        height: 70vh;
+        min-height: 450px;
+        margin-top: 5px;
+    }
+
+    .main iframe {
+        width: 100%;
+        height: 100%;
+    }
+
+    
+    /* WELCOME MESSAGE - PHONE ONLY */
+    .welcome {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px 12px;
+        box-sizing: border-box;
+    }
+
+    .welcome h1 {
+        font-size: 28px;
+        text-align: center;
+        margin: 0 0 10px 0;
+        width: 100%;
+    }
+
+    .welcome p {
+        font-size: 16px;
+        line-height: 1.5;
+        text-align: center;
+        margin: 0;
+        width: 100%;
+    }
+
+
+    /* FOOTER */
+    .footer {
+        width: 96%;
+        height: auto;
+        min-height: 45px;
+        padding: 8px;
+    }
+
+    .footer p {
+        font-size: 11px;
+        margin: 5px 0;
+        line-height: 1.5;
+    }
+
+    /* HOME PAGE */
+    .home {
+        padding: 15px;
+    }
+
+    .content {
+        flex-direction: column;
+        gap: 20px;
+        min-height: 0;
+        margin-top: 10px;
+    }
+
+    .text {
+        width: 100%;
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .text h1 {
+        font-size: 32px;
+    }
+
+    .text p {
+        font-size: 15px;
+    }
+
+    .image-area {
+        width: 100%;
+    }
+
+    .image-area img {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        max-height: 250px;
+    }
+
+    .bottom {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 25px;
+    }
+
+    .info {
+        width: 100%;
+    }
+
+    /* PRODUCT TABLES */
+    table {
+        width: 100%;
+        height: auto;
+        table-layout: fixed;
+    }
+
+    td {
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    td img {
+        width: 100%;
+        height: 100px;
+        object-fit: contain;
+    }
+
+    .product-price {
+        font-size: 12px;
+        margin: 3px;
+    }
+
+    .product-bottom button {
+        font-size: 11px;
+        padding: 5px;
+        margin: 3px;
+        max-width: 100%;
+    }
+
+    /* UNIFORM DETAILS */
+    .uniform-details,
+    .pe-details {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 10px;
+        margin: 10px auto;
+    }
+
+    .uniform-image,
+    .pe-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .uniform-image img,
+    .pe-image img {
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        max-height: 280px;
+        object-fit: contain;
+    }
+
+    .uniform-info,
+    .pe-info {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .uniform-info h1,
+    .pe-info h1 {
+        font-size: 25px;
+    }
+
+    .uniform-info h2,
+    .pe-info h2 {
+        font-size: 21px;
+    }
+
+    .uniform-option label,
+    .pe-option label {
+        width: 75px;
+        font-size: 14px;
+    }
+
+    .uniform-option select,
+    .pe-option select {
+        width: calc(100% - 85px);
+        max-width: 220px;
+        box-sizing: border-box;
+    }
+
+    .buy-button,
+    .pe-buy-button {
+        max-width: 100%;
+        padding: 10px 22px;
+    }
+
+    /* ABOUT PAGE */
+    .about-page {
+        width: 96%;
+        margin: 15px auto;
+    }
+
+    .about-story,
+    .about-contact {
+        flex-direction: column;
+        gap: 18px;
+        padding: 15px;
+    }
+
+    .story-description,
+    .about-developers,
+    .about-map,
+    .about-details {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .story-description p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .about-developers {
+        gap: 10px;
+    }
+
+    .developer {
+        width: 50%;
+        min-width: 0;
+        padding: 6px;
+    }
+
+    .developer img {
+        height: 110px;
+        max-width: 100%;
+    }
+
+    .about-map iframe {
+        width: 100%;
+        height: 220px;
+    }
+
+    /* PREVENT LARGE ELEMENTS FROM OVERFLOWING */
+    img,
+    iframe,
+    video {
+        max-width: 100%;
+    }
+
+    input,
+    select,
+    textarea,
+    button {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+
+
+/* PRODUCT LAYOUT FOR PHONES ONLY */
+@media screen and (max-width: 650px) {
+
+    .products-table {
+        width: 100%;
+        height: auto;
+        table-layout: fixed;
+    }
+
+    .products-table tr {
+        display: contents;
+    }
+
+    .products-table tbody {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .products-table td {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        overflow-wrap: anywhere;
+        font-size: 13px;
+    }
+
+    .products-table td img {
+        width: 100%;
+        height: 100px;
+        object-fit: contain;
+    }
+
+    .products-table .product-bottom {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .products-table .product-price {
+        font-size: 12px;
+    }
+
+    .products-table .product-bottom button {
+        max-width: 100%;
+        padding: 5px;
+        font-size: 11px;
+        margin: 0;
+    }
+}
+
+
