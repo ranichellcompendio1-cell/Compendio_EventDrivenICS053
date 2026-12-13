@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Location Map</title>
+
+    <!-- Leaflet CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Leaflet JavaScript -->
+    <script
+        src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        defer
+    ></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>My Location Map</h1>
+        <p>Explore 10 Locations in Manolo Fortich, Bukidnon</p>
+    </header>
+
+    <main class="container">
+
+        <section class="map-section">
+
+            <h2>Find a Location</h2>
+
+            <!-- Search Bar -->
+            <div class="search-container">
+
+                <input
+                    type="text"
+                    id="locationSearch"
+                    placeholder="Search pinned locations..."
+                    autocomplete="off"
+                >
+
+                <button id="clearSearch" type="button">
+                    Clear
+                </button>
+
+                <div
+                    id="searchResults"
+                    class="search-results"
+                ></div>
+
+            </div>
+
+            <!-- Location Dropdown -->
+            <div class="dropdown-container">
+
+                <label for="locationDropdown">
+                    Select a pinned location:
+                </label>
+
+                <select id="locationDropdown">
+                    <option value="">-- Choose Location --</option>
+                </select>
+
+            </div>
+
+            <!-- Map -->
+            <div id="mymap"></div>
+
+            <!-- Map Controls -->
+            <div class="map-controls">
+
+                <button id="zoomOutBtn" type="button">
+                    Zoom Out
+                </button>
+
+                <button id="showAllBtn" type="button">
+                    Show All Locations
+                </button>
+
+            </div>
+
+            <p class="map-note">
+                Click any marker to view its location details.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Powered by LeafletJS and OpenStreetMap</p>
+    </footer>
+
+</body>
+</html>
