@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Source Code — Ranichell Compendio Portfolio</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Arial, Helvetica, sans-serif; background: #f4f7f6; color: #333; }
+
+  .topbar { background: #0f766e; color: #fff; padding: 18px 20px; }
+  .topbar-in { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+  .back-link { color: #fff; text-decoration: none; font-weight: bold; font-size: 14px; }
+  .back-link:hover { text-decoration: underline; }
+  .topbar h1 { font-size: 20px; }
+  .topbar .spacer { flex: 1; }
+  .btn {
+    text-decoration: none; font-size: 14px; font-weight: bold; padding: 10px 18px;
+    border-radius: 8px; cursor: pointer; border: none; font-family: inherit;
+  }
+  .btn-demo { background: #fff; color: #0f766e; }
+  .btn-demo:hover { background: #f0fdfa; }
+  .btn-copy { background: #134e4a; color: #fff; }
+  .btn-copy:hover { background: #0b3d39; }
+
+  .container { width: 90%; max-width: 1200px; margin: 30px auto 10px; }
+  .subtitle { color: #64748b; font-size: 14px; margin-bottom: 18px; }
+
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0; }
+  .tab {
+    font-family: inherit; font-size: 13.5px; font-weight: bold; cursor: pointer;
+    background: #e2e8f0; color: #475569; border: 1px solid #cbd5e1; border-bottom: none;
+    border-radius: 10px 10px 0 0; padding: 10px 16px;
+  }
+  .tab:hover { background: #f0fdfa; color: #0f766e; }
+  .tab.active { background: #0f172a; color: #5eead4; border-color: #0f172a; }
+
+  .code-wrap { background: #0f172a; border-radius: 0 12px 12px 12px; overflow: hidden; }
+  .code-bar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 10px 16px; background: #1e293b; color: #94a3b8; font-size: 13px;
+    font-family: Consolas, "Courier New", monospace;
+  }
+  pre {
+    padding: 20px; overflow: auto; max-height: 68vh;
+    color: #e2e8f0; font-family: Consolas, "Courier New", monospace;
+    font-size: 13.5px; line-height: 1.6; white-space: pre;
+  }
+  .status { color: #94a3b8; padding: 8px 20px 20px; font-size: 13px; }
+  .error-box {
+    display: none; background: #fef2f2; border: 1px solid #fecaca; color: #991b1b;
+    border-radius: 12px; padding: 22px; font-size: 14.5px; line-height: 1.6;
+  }
+  .error-box.show { display: block; }
+
+  footer { text-align: center; color: #64748b; font-size: 13px; padding: 30px 15px 40px; }
+
+  @media (max-width: 600px) {
+    pre { font-size: 12px; padding: 14px; }
+    .topbar h1 { font-size: 17px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-in">
+    <a class="back-link" href="index.html">← Back to Portfolio</a>
+    <h1 id="activityTitle">Source Code</h1>
+    <span class="spacer"></span>
+    <a class="btn btn-demo" id="demoLink" href="#" target="_blank" rel="noopener">Live Demo ↗</a>
+    <button class="btn btn-copy" id="copyBtn" type="button">Copy Code</button>
+  </div>
+</div>
+
+<main class="container">
+  <p class="subtitle" id="activitySubtitle"></p>
+
+  <div id="viewerBody">
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div class="code-wrap">
+      <div class="code-bar"><span id="fileLabel"></span><span id="fileMeta"></span></div>
+      <pre><code id="codeBlock">Loading code…</code></pre>
+      <div class="status" id="statusText"></div>
+    </div>
+  </div>
+
+  <div class="error-box" id="errorBox"></div>
+</main>
+
+<footer>Ranichell Compendio · ICS 053 Event-Driven Programming</footer>
+
+<script>
+  // Manifest: activity key -> title, live demo url, and its source files.
+  // The viewer fetches these real files, so the code shown is always in sync.
+  var MANIFEST = {
+    "1": { title: "Activity 1 — Personal Portfolio Page", demo: "activity%201.html",
+           files: [ { label: "activity 1.html", path: "activity 1.html" } ] },
+    "2": { title: "Activity 2 — Lists: Fruits & Bucket List", demo: "activity%202.html",
+           files: [ { label: "activity 2.html", path: "activity 2.html" } ] },
+    "3": { title: "Activity 3 — Food Menu Table", demo: "activity%203.html",
+           files: [ { label: "activity 3.html", path: "activity 3.html" } ] },
+    "4": { title: "Activity 4 — NBSC CampusWear Shop", demo: "activity4/index.html",
+           files: [
+             { label: "index.html",        path: "activity4/index.html" },
+             { label: "home.html",         path: "activity4/home.html" },
+             { label: "about.html",        path: "activity4/about.html" },
+             { label: "products.html",     path: "activity4/products.html" },
+             { label: "uniformDetails.html", path: "activity4/uniformDetails.html" },
+             { label: "peDetails.html",    path: "activity4/peDetails.html" },
+             { label: "typebDetails.html", path: "activity4/typebDetails.html" },
+             { label: "nstpDetails.html",  path: "activity4/nstpDetails.html" },
+             { label: "logoDetails.html",  path: "activity4/logoDetails.html" },
+             { label: "varsityDetails.html", path: "activity4/varsityDetails.html" },
+             { label: "style.css",         path: "activity4/style.css" }
+           ] },
+    "5": { title: "Activity 5 — JavaScript Alert", demo: "activity%205.html",
+           files: [ { label: "activity 5.html", path: "activity 5.html" } ] },
+    "6": { title: "Activity 6 — JavaScript Prompt", demo: "activity%206.html",
+           files: [ { label: "activity 6.html", path: "activity 6.html" } ] },
+    "7": { title: "Activity 7 — Arithmetic Operators", demo: "actvity7/activity7.html",
+           files: [
+             { label: "activity7.html", path: "actvity7/activity7.html" },
+             { label: "script.js",      path: "actvity7/script.js" }
+           ] },
+    "8": { title: "Activity 8 — Looping Statements", demo: "activity8/activity%208.html",
+           files: [
+             { label: "activity 8.html", path: "activity8/activity 8.html" },
+             { label: "styles.css",      path: "activity8/styles.css" },
+             { label: "scriptLoop.js",   path: "activity8/scriptLoop.js" }
+           ] },
+    "9": { title: "Activity 9 — Random Number Generator", demo: "activity9/index.html",
+           files: [
+             { label: "index.html", path: "activity9/index.html" },
+             { label: "script.js",  path: "activity9/script.js" }
+           ] },
+    "10": { title: "Activity 10 — HTML DOM Events", demo: "activity%2010.html",
+            files: [ { label: "activity 10.html", path: "activity 10.html" } ] },
+    "11": { title: "Activity 11 — Random Name Picker", demo: "activity11/activity11.html",
+            files: [
+              { label: "activity11.html", path: "activity11/activity11.html" },
+              { label: "script.js",       path: "activity11/script.js" },
+              { label: "style.css",       path: "activity11/style.css" }
+            ] },
+    "locations": { title: "Location Map — My Location Map", demo: "locations.html",
+            files: [
+              { label: "locations.html", path: "locations.html" },
+              { label: "script.js",      path: "script.js" },
+              { label: "styles.css",     path: "styles.css" }
+            ] },
+    "api": { title: "API Integration — User Directory", demo: "API%20Integration/index.html",
+            files: [
+              { label: "index.html", path: "API Integration/index.html" },
+              { label: "script.js",  path: "API Integration/script.js" },
+              { label: "style.css",  path: "API Integration/style.css" }
+            ] }
+  };
+
+  var key = new URLSearchParams(window.location.search).get("activity");
+  var activity = MANIFEST[key];
+  var cache = {};          // path -> source text (avoids refetching on tab switch)
+  var currentText = "";
+  var currentFile = null;
+
+  var codeBlock  = document.getElementById("codeBlock");
+  var fileLabel  = document.getElementById("fileLabel");
+  var fileMeta   = document.getElementById("fileMeta");
+  var statusText = document.getElementById("statusText");
+  var tabsEl     = document.getElementById("tabs");
+  var errorBox   = document.getElementById("errorBox");
+
+  function showError(message) {
+    document.getElementById("viewerBody").style.display = "none";
+    errorBox.textContent = message;
+    errorBox.classList.add("show");
+  }
+
+  function renderTabs() {
+    tabsEl.innerHTML = "";
+    activity.files.forEach(function (file) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "tab" + (file === currentFile ? " active" : "");
+      btn.setAttribute("role", "tab");
+      btn.textContent = file.label;
+      btn.addEventListener("click", function () { selectFile(file); });
+      tabsEl.appendChild(btn);
+    });
+  }
+
+  function showCode(file, text) {
+    currentFile = file;
+    currentText = text;
+    codeBlock.textContent = text;   // textContent: source is never injected as HTML
+    fileLabel.textContent = file.path;
+    var lines = text.split("\n").length;
+    fileMeta.textContent = lines + " lines · " + text.length + " chars";
+    statusText.textContent = "";
+    renderTabs();
+  }
+
+  function selectFile(file) {
+    if (cache[file.path] !== undefined) {
+      showCode(file, cache[file.path]);
+      return;
+    }
+    currentFile = file;
+    renderTabs();
+    codeBlock.textContent = "Loading " + file.path + " …";
+    fileLabel.textContent = file.path;
+    fileMeta.textContent = "";
+    statusText.textContent = "";
+
+    fetch(encodeURI(file.path))
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.text();
+      })
+      .then(function (text) {
+        cache[file.path] = text;
+        if (currentFile === file) showCode(file, text);
+      })
+      .catch(function () {
+        if (currentFile !== file) return;
+        codeBlock.textContent = "";
+        statusText.textContent = "Could not load " + file.path +
+          ". Make sure you are viewing this page through XAMPP/localhost (not file://), then refresh.";
+      });
+  }
+
+  document.getElementById("copyBtn").addEventListener("click", function () {
+    var btn = this;
+    function done() {
+      var old = btn.textContent;
+      btn.textContent = "Copied ✓";
+      setTimeout(function () { btn.textContent = old; }, 1600);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(currentText).then(done, done);
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = currentText;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); } catch (e) { /* clipboard unavailable */ }
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  if (!activity) {
+    showError("Unknown activity \"" + (key || "") + "\". Go back to the portfolio and pick an activity card.");
+  } else {
+    document.title = activity.title + " — Source Code";
+    document.getElementById("activityTitle").textContent = activity.title;
+    document.getElementById("activitySubtitle").textContent =
+      "Showing the actual source files of this activity — switch tabs for multi-file activities.";
+    document.getElementById("demoLink").href = activity.demo;
+    selectFile(activity.files[0]);
+  }
+</script>
+</body>
+</html>

@@ -1,9 +1,212 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>Activity 1</title>
-    </head>
-    <body>
-        <h1>Ranichell Compendio's Portfolio </h1>
-    </body>
-</html> 
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ranichell Compendio — ICS 053 Portfolio</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Arial, Helvetica, sans-serif; background: #f4f7f6; color: #333; }
+
+  .hero { background: #0f766e; color: #fff; text-align: center; padding: 50px 20px 40px; }
+  .hero h1 { font-size: 34px; margin-bottom: 10px; }
+  .hero p { font-size: 16px; opacity: .9; }
+  .hero .course {
+    display: inline-block; margin-top: 18px; padding: 8px 18px;
+    border: 1px solid rgba(255,255,255,.6); border-radius: 999px; font-size: 13px;
+  }
+
+  .container { width: 90%; max-width: 1200px; margin: 35px auto 10px; }
+  .container h2 { color: #0f766e; margin-bottom: 20px; font-size: 22px; }
+
+  .grid {
+    display: grid; gap: 18px;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+
+  .card {
+    background: #fff; border: 1px solid #e2e8f0; border-radius: 12px;
+    padding: 22px; display: flex; flex-direction: column; gap: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,.05);
+  }
+  .card:hover { border-color: #0f766e; box-shadow: 0 4px 14px rgba(15,118,110,.15); }
+
+  .card-top { display: flex; align-items: center; justify-content: space-between; }
+  .badge {
+    background: #0f766e; color: #fff; font-weight: bold; font-size: 13px;
+    padding: 6px 12px; border-radius: 999px;
+  }
+  .card.featured .badge { background: #9333ea; }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag { background: #f0fdfa; color: #0f766e; font-size: 11px; font-weight: bold; padding: 4px 9px; border-radius: 999px; }
+
+  .card h3 { font-size: 18px; color: #134e4a; }
+  .card p { font-size: 14px; line-height: 1.55; color: #555; flex: 1; }
+
+  .actions { display: flex; gap: 10px; margin-top: 6px; }
+  .btn {
+    flex: 1; text-align: center; text-decoration: none; font-size: 14px; font-weight: bold;
+    padding: 11px 12px; border-radius: 8px;
+  }
+  .btn-demo { background: #0f766e; color: #fff; }
+  .btn-demo:hover { background: #115e59; }
+  .btn-code { background: #fff; color: #0f766e; border: 2px solid #0f766e; }
+  .btn-code:hover { background: #f0fdfa; }
+
+  footer { text-align: center; color: #64748b; font-size: 13px; padding: 30px 15px 40px; }
+
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 26px; }
+    .actions { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1>Ranichell Compendio</h1>
+  <p>My ICS 053 portfolio — every activity, live demo + source code.</p>
+  <span class="course">ICS 053 · Event-Driven Programming</span>
+</header>
+
+<main class="container">
+  <h2>Activities</h2>
+  <div class="grid">
+
+    <article class="card">
+      <div class="card-top"><span class="badge">Activity 1</span><span class="tags"><span class="tag">HTML</span></span></div>
+      <h3>Personal Portfolio Page</h3>
+      <p>My first webpage — a simple portfolio heading built with basic HTML.</p>
+      <div class="actions">
+        <a class="btn btn-demo" href="activity%201.html" target="_blank" rel="noopener">Live Demo</a>
+        <a class="btn btn-code" href="viewer.html?activity=1">View Code</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><span class="badge">Activity 2</span><span class="tags"><span class="tag">HTML</span></span></div>
+      <h3>Lists — Fruits &amp; Bucket List</h3>
+      <p>Ordered and unordered lists styled inline: favorite fruits and places to visit.</p>
+      <div class="actions">
+        <a class="btn btn-demo" href="activity%202.html" target="_blank" rel="noopener">Live Demo</a>
+        <a class="btn btn-code" href="viewer.html?activity=2">View Code</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><span class="badge">Activity 3</span><span class="tags"><span class="tag">HTML</span></span></div>
+      <h3>Food Menu Table</h3>
+      <p>An HTML table gallery of favorite foods with images and labels.</p>
+      <div class="actions">
+        <a class="btn btn-demo" href="activity%203.html" target="_blank" rel="noopener">Live Demo</a>
+        <a class="btn btn-code" href="viewer.html?activity=3">View Code</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><span class="badge">Activity 4</span><span class="tags"><span class="tag">HTML</span><span class="tag">CSS</span></span></div>
+      <h3>NBSC CampusWear Shop</h3>
+      <p>Multi-page school wear website — home, products, about, and product detail pages.</p>
+      <div class="actions">
+        <a class="btn btn-demo" href="activity4/index.html" target="_blank" rel="noopener">Live Demo</a>
+        <a class="btn btn-code" href="viewer.html?activity=4">View Code</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><span class="badge">Activity 5</span><span class="tags"><span class="tag">JavaScript</span></span></div>
+      <h3>JavaScript Alert</h3>
+      <p>Displaying messages in the browser using JavaScript <code>alert()</code>.</p>
+      <div class="actions">
+        <a class="btn btn-demo" href="activity%205.html" target="_blank" rel="noopener">Live Demo</a>
+        <a class="btn btn-code" href="viewer.html?activity=5">View Code</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><span class="badge">Activity 6</span><span class="tags"><span class="tag">JavaScript</span></span></div>
+      <h3>JavaScript Prompt</h3>
+      <p>Getting user input in the browser using JavaScript <code>prompt()</code>.</p>
+      <div class="actions">
+        <a class="btn btn-demo" href="activity%206.html" target="_blank" rel="noopener">Live Demo</a>
+        <a class="btn btn-code" href="viewer.html?activity=6">View Code</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><span class="badge">Activity 7</span><span class="tags"><span class="tag">JavaScript</span></span></div>
+      <h3>Arithmetic Operators</h3>
+      <p>Performing arithmetic operations with JavaScript operators.</p>
+      <div class="actions">
+        <a class="btn btn-demo" href="actvity7/activity7.html" target="_blank" rel="noopener">Live Demo</a>
+        <a class="btn btn-code" href="viewer.html?activity=7">View Code</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><span class="badge">Activity 8</span><span class="tags"><span class="tag">JavaScript</span></span></div>
+      <h3>Looping Statements</h3>
+      <p><code>for</code>, <code>while</code>, and <code>do-while</code> loops in JavaScript.</p>
+      <div class="actions">
+        <a class="btn btn-demo" href="activity8/activity%208.html" target="_blank" rel="noopener">Live Demo</a>
+        <a class="btn btn-code" href="viewer.html?activity=8">View Code</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><span class="badge">Activity 9</span><span class="tags"><span class="tag">JavaScript</span></span></div>
+      <h3>Random Number Generator</h3>
+      <p>Generating a random number from 1 to 100 with JavaScript.</p>
+      <div class="actions">
+        <a class="btn btn-demo" href="activity9/index.html" target="_blank" rel="noopener">Live Demo</a>
+        <a class="btn btn-code" href="viewer.html?activity=9">View Code</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><span class="badge">Activity 10</span><span class="tags"><span class="tag">HTML</span><span class="tag">JavaScript</span></span></div>
+      <h3>HTML DOM Events</h3>
+      <p>Responding to browser events, featuring the <code>onmouseenter</code> event.</p>
+      <div class="actions">
+        <a class="btn btn-demo" href="activity%2010.html" target="_blank" rel="noopener">Live Demo</a>
+        <a class="btn btn-code" href="viewer.html?activity=10">View Code</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><span class="badge">Activity 11</span><span class="tags"><span class="tag">JavaScript</span></span></div>
+      <h3>Random Name Picker</h3>
+      <p>Randomly picking a name from a list using JavaScript.</p>
+      <div class="actions">
+        <a class="btn btn-demo" href="activity11/activity11.html" target="_blank" rel="noopener">Live Demo</a>
+        <a class="btn btn-code" href="viewer.html?activity=11">View Code</a>
+      </div>
+    </article>
+
+    <article class="card featured">
+      <div class="card-top"><span class="badge">Location Map</span><span class="tags"><span class="tag">Leaflet</span><span class="tag">OpenStreetMap</span></span></div>
+      <h3>My Location Map</h3>
+      <p>Interactive map of 10 pinned locations in Manolo Fortich, Bukidnon — with search and a location dropdown.</p>
+      <div class="actions">
+        <a class="btn btn-demo" href="locations.html" target="_blank" rel="noopener">Live Demo</a>
+        <a class="btn btn-code" href="viewer.html?activity=locations">View Code</a>
+      </div>
+    </article>
+
+    <article class="card featured">
+      <div class="card-top"><span class="badge">API Integration</span><span class="tags"><span class="tag">API</span><span class="tag">JavaScript</span></span></div>
+      <h3>User Directory</h3>
+      <p>Fetching and displaying user data from an external API.</p>
+      <div class="actions">
+        <a class="btn btn-demo" href="API%20Integration/index.html" target="_blank" rel="noopener">Live Demo</a>
+        <a class="btn btn-code" href="viewer.html?activity=api">View Code</a>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+<footer>Ranichell Compendio · ICS 053 Event-Driven Programming</footer>
+
+</body>
+</html>
